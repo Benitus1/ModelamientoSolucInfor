@@ -29,10 +29,7 @@
 
 <h1 align="center">🦆</h1>
 
-<p align="center">
-  <b>Repositor Pro</b> no es un repositorio. Es una <b>arma de destrucción masiva en producción</b>.<br>
-  Programado a las 4:20 AM con una mano en el teclado, otra en una bolsa de <b>Doritos</b> y los ojos inyectados en <b>Mountain Dew</b>.<br>
-  <i>Si Linus Torvalds viera este código, tiraría su PC por la ventana y se haría monje tibetano.</i>
+
 </p>
 
 <div align="center">
