@@ -4,11 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,20:ff7f00,40:ffff00,60:00ff00,80:0000ff,100:8b00ff&height=260&section=header&text=★%20REPOSITOR%20PRO%20★&fontSize=75&fontColor=ffffff&animation=blinking&fontAlignY=38&desc=360%20NOSCOPE%20%7C%20420%20BLAZE%20IT%20%7C%20GIT%20PUSH%20--FORCE%20EDITION&descAlignY=65&descSize=19" width="100%"/>
 
 <!-- BARRA DE ANUNCIO TIPO TELEVISIÓN DE MADRUGADA -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=900&size=20&duration=1200&pause=300&color=FF0055&background=00000000&center=true&vCenter=true&width=900&lines=🚨+MOM+GET+THE+CAMERA!+🚨;🔥+OH+BABY+A+TRIPLE+COMMIT!+🔥;💀+CRITICAL+HIT+99999+DMG+TO+PRODUCTION+💀;🔺+ILLUMINATI+CONFIRMED+IN+LINE+42+🔺;⚡+POWERED+BY+DORITOS+%26+MOUNTAIN+DEW+⚡" alt="Typing SVG" />
-</a>
 
-<br>
 
 <!-- PARED DE BADGES ULTRA DOPAMINA -->
 <p align="center">
