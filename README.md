@@ -35,7 +35,7 @@
 <div align="center">
   <img src="https://media.giphy.com/media/YQitE4YNQNahy/giphy.gif" width="480" alt="Hackerman">
   <br>
-  <sub><i>Figura 1: Yo cambiando un punto y coma en producción sin hacer backup.</i></sub>
+
 </div>
 
 <br>
