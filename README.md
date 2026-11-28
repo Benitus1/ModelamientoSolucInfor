@@ -17,16 +17,11 @@
 <!-- COLLAGE CAÓTICO DE GIFS EN TABLA INVISIBLE -->
 <table>
   <tr>
-    <td align="center"><img src="https://media.giphy.com/media/qUlHlA7VTUxd6/giphy.gif" width="220" height="160"><br><b>🐸 DAT BOI / MLG FROG</b></td>
-    <td align="center"><img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="220" height="160"><br><b>💥 EXPLOSION.MP4</b></td>
-    <td align="center"><img src="https://media.giphy.com/media/l41lFw057lAJQMwg0/giphy.gif" width="220" height="160"><br><b>🔺 X-FILES THEME INTENSIFIES</b></td>
-  </tr>
+
 </table>
 
 <br>
 
-> ### 🔊 **`[AIRHORN EARRAPE SOUND EFFECT PLAYING AT 400% VOLUME]`**
-> ## **`PEW-PEW-PEW-PEW-PEEEEEEEEEEEEEW 🎺🎺🎺`**
 
 </div>
 
