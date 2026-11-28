@@ -5,9 +5,7 @@
 
 <!-- BARRA DE ANUNCIO TIPO TELEVISIÓN DE MADRUGADA -->
 
-<div align="center">
-  <img src="https://media.giphy.com/media/YQitE4YNQNahy/giphy.gif" width="480" alt="Hackerman">
-  <br>
+
 <!-- PARED DE BADGES ULTRA DOPAMINA -->
 
 
@@ -15,7 +13,9 @@
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 <br>
-
+<div align="center">
+  <img src="https://media.giphy.com/media/YQitE4YNQNahy/giphy.gif" width="480" alt="Hackerman">
+  <br>
 <!-- COLLAGE CAÓTICO DE GIFS EN TABLA INVISIBLE -->
 <table>
   <tr>
