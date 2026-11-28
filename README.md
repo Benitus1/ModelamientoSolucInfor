@@ -7,17 +7,7 @@
 
 
 <!-- PARED DE BADGES ULTRA DOPAMINA -->
-<p align="center">
-  <img src="https://img.shields.io/badge/MLG-CERTIFIED%20PRO%20GAMER-ff0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  <img src="https://img.shields.io/badge/DORITOS-NACHO%20CHEESE%20OVERCLOCK-ff6600?style=for-the-badge&logo=dependabot&logoColor=white" />
-  <img src="https://img.shields.io/badge/MOUNTAIN%20DEW-999%25%20CAFFEINE-39ff14?style=for-the-badge&logo=monster&logoColor=black" />
-  <img src="https://img.shields.io/badge/360%20NOSCOPE-100%25%20ACCURACY-00ffff?style=for-the-badge&logo=target&logoColor=black" />
-  <br>
-  <img src="https://img.shields.io/badge/ILLUMINATI-CONFIRMED-008000?style=for-the-badge&logo=eye&logoColor=white" />
-  <img src="https://img.shields.io/badge/BUGS-0%25%20(TRUST%20ME%20BRO)-8a2be2?style=for-the-badge&logo=bugatti&logoColor=white" />
-  <img src="https://img.shields.io/badge/AIRHORN-PEW%20PEW%20PEW-ffd700?style=for-the-badge&logo=soundcloud&logoColor=black" />
-  <img src="https://img.shields.io/badge/SKILL%20ISSUE-DETECTED-ff1493?style=for-the-badge&logo=skull&logoColor=white" />
-</p>
+
 
 <!-- SEPARADOR ANIMADO LASER -->
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
