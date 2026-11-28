@@ -1,66 +1,100 @@
 <div align="center">
 
-<!-- BANNER ANIMADO ESTILO CABECERA ÉPICA -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,50:00ff00,100:0000ff&height=220&section=header&text=REPOSITOR%20PRO&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=360%20NOSCOPE%20GIT%20PUSH%20--FORCE%20EDITION&descAlignY=60&descSize=20" width="100%"/>
+<!-- BANNER PRINCIPAL CON ONDAS RGB + GLITCH -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,20:ff7f00,40:ffff00,60:00ff00,80:0000ff,100:8b00ff&height=260&section=header&text=★%20REPOSITOR%20PRO%20★&fontSize=75&fontColor=ffffff&animation=blinking&fontAlignY=38&desc=360%20NOSCOPE%20%7C%20420%20BLAZE%20IT%20%7C%20GIT%20PUSH%20--FORCE%20EDITION&descAlignY=65&descSize=19" width="100%"/>
 
-<!-- TEXTO MÁQUINA DE ESCRIBIR -->
+<!-- BARRA DE ANUNCIO TIPO TELEVISIÓN DE MADRUGADA -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=1500&pause=500&color=39FF14&center=true&vCenter=true&width=750&lines=OH+BABY+A+TRIPLE+COMMIT!;MOM+GET+THE+CAMERA!;420%20BLAZE%20IT%20PRODUCTION%20DEPLOY;NO%20BUGS%20JUST%20FEATURES%20(100%25%20REAL%20NO%20FAKE);SMOKE%20WEED%20EVERY%20MERGE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&weight=900&size=20&duration=1200&pause=300&color=FF0055&background=00000000&center=true&vCenter=true&width=900&lines=🚨+MOM+GET+THE+CAMERA!+🚨;🔥+OH+BABY+A+TRIPLE+COMMIT!+🔥;💀+CRITICAL+HIT+99999+DMG+TO+PRODUCTION+💀;🔺+ILLUMINATI+CONFIRMED+IN+LINE+42+🔺;⚡+POWERED+BY+DORITOS+%26+MOUNTAIN+DEW+⚡" alt="Typing SVG" />
 </a>
 
 <br>
 
-<!-- BADGES DE INSERCIÓN DE DOPAMINA -->
-![MLG](https://img.shields.io/badge/MLG-CERTIFIED%20PRO-ff0000?style=for-the-badge&logo=youtube&logoColor=white)
-![DORITOS](https://img.shields.io/badge/POWERED%20BY-DORITOS%20NACHO-ff6600?style=for-the-badge&logo=dependabot&logoColor=white)
-![MOUNTAIN DEW](https://img.shields.io/badge/HYDRATION-MOUNTAIN%20DEW-39ff14?style=for-the-badge&logo=monster&logoColor=black)
-![ILLUMINATI](https://img.shields.io/badge/ILLUMINATI-CONFIRMED-008000?style=for-the-badge&logo=eye&logoColor=white)
-![SKIBIDI](https://img.shields.io/badge/BUGS-0%25%20(TRUST%20ME%20BRO)-blueviolet?style=for-the-badge)
+<!-- PARED DE BADGES ULTRA DOPAMINA -->
+<p align="center">
+  <img src="https://img.shields.io/badge/MLG-CERTIFIED%20PRO%20GAMER-ff0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  <img src="https://img.shields.io/badge/DORITOS-NACHO%20CHEESE%20OVERCLOCK-ff6600?style=for-the-badge&logo=dependabot&logoColor=white" />
+  <img src="https://img.shields.io/badge/MOUNTAIN%20DEW-999%25%20CAFFEINE-39ff14?style=for-the-badge&logo=monster&logoColor=black" />
+  <img src="https://img.shields.io/badge/360%20NOSCOPE-100%25%20ACCURACY-00ffff?style=for-the-badge&logo=target&logoColor=black" />
+  <br>
+  <img src="https://img.shields.io/badge/ILLUMINATI-CONFIRMED-008000?style=for-the-badge&logo=eye&logoColor=white" />
+  <img src="https://img.shields.io/badge/BUGS-0%25%20(TRUST%20ME%20BRO)-8a2be2?style=for-the-badge&logo=bugatti&logoColor=white" />
+  <img src="https://img.shields.io/badge/AIRHORN-PEW%20PEW%20PEW-ffd700?style=for-the-badge&logo=soundcloud&logoColor=black" />
+  <img src="https://img.shields.io/badge/SKILL%20ISSUE-DETECTED-ff1493?style=for-the-badge&logo=skull&logoColor=white" />
+</p>
+
+<!-- SEPARADOR ANIMADO LASER -->
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<br>
+
+<!-- COLLAGE CAÓTICO DE GIFS EN TABLA INVISIBLE -->
+<table>
+  <tr>
+    <td align="center"><img src="https://media.giphy.com/media/qUlHlA7VTUxd6/giphy.gif" width="220" height="160"><br><b>🐸 DAT BOI / MLG FROG</b></td>
+    <td align="center"><img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="220" height="160"><br><b>💥 EXPLOSION.MP4</b></td>
+    <td align="center"><img src="https://media.giphy.com/media/l41lFw057lAJQMwg0/giphy.gif" width="220" height="160"><br><b>🔺 X-FILES THEME INTENSIFIES</b></td>
+  </tr>
+</table>
+
+<br>
+
+> ### 🔊 **`[AIRHORN EARRAPE SOUND EFFECT PLAYING AT 400% VOLUME]`**
+> ## **`PEW-PEW-PEW-PEW-PEEEEEEEEEEEEEW 🎺🎺🎺`**
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-<h2 align="center">🚨 WARNING: EXTREME SKILL ISSUE DETECTED 🚨</h2>
+<h1 align="center">🔥 ¿QUÉ ES ESTA ABERRACIÓN DIVINA DEL CÓDIGO? 🔥</h1>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qUlHlA7VTUxd6/giphy.gif" width="450" alt="MLG Frog">
-  <br>
-  <i>POV: Hiciste un <code>git push --force</code> un viernes a las 18:59 y funcionó a la primera.</i>
+  <b>Repositor Pro</b> no es un repositorio. Es una <b>arma de destrucción masiva en producción</b>.<br>
+  Programado a las 4:20 AM con una mano en el teclado, otra en una bolsa de <b>Doritos</b> y los ojos inyectados en <b>Mountain Dew</b>.<br>
+  <i>Si Linus Torvalds viera este código, tiraría su PC por la ventana y se haría monje tibetano.</i>
 </p>
 
----
+<div align="center">
+  <img src="https://media.giphy.com/media/YQitE4YNQNahy/giphy.gif" width="480" alt="Hackerman">
+  <br>
+  <sub><i>Figura 1: Yo cambiando un punto y coma en producción sin hacer backup.</i></sub>
+</div>
 
-## 🔥 ¿QUÉ ES ESTA OBRA MAESTRA DE LA INGENIERÍA?
+<br>
 
-**Repositor Pro** no es un simple repositorio. Es una **experiencia espiritual**, un estilo de vida, el código que haría llorar de emoción a Linus Torvalds mientras toma Mountain Dew y hace un *360 No-Scope* desde lo alto de Rust.
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-> *"Si compila, no lo toques. Si no compila, échale la culpa a la caché o a un rayo cósmico."*  
-> — **Sun Tzu, El Arte de la Guerra en Producción**
+<h2 align="center">⚡ ARSENAL TECNOLÓGICO (NIVEL DIOS OLÍMPICO) ⚡</h2>
 
----
+<div align="center">
 
-## ⚡ TECH STACK (PURA POTENCIA BRUTA)
+| ⚙️ Módulo / Tecnología | 📊 Nivel de Poder | 💀 Efecto Secundario en la Realidad | Estado |
+| :--- | :---: | :--- | :---: |
+| **🍝 Código Espagueti™ v9.9** | `OVER 9000` | Nadie sabe cómo funciona, ni siquiera Dios. | 🟢 `ON FIRE` |
+| **📋 StackOverflow Copy-Paste** | `MAXED OUT` | Las teclas `Ctrl`, `C` y `V` se fundieron con el plástico. | 🟢 `GODLIKE` |
+| **🙏 Fe Ciega & Rezos** | `100.00%` | Único framework de testing unitario aprobado por la NASA. | 🟡 `PRAYING` |
+| **🤖 IA Mística Alucinógena** | `ULTRA INSTINCT` | *"No entiendo el error, arréglalo porfa te lo ruego"*. | 🔴 `CRITICAL` |
+| **💥 `git push --force`** | `360 NOSCOPE` | Borra el trabajo de tus compañeros con estilo épico. | 🟣 `LETHAL` |
 
-| Tecnología | Nivel de Poder | Efecto Secundario |
-| :--- | :---: | :--- |
-| **Código Espagueti™** | `9001+` | Nadie sabe cómo funciona, ni siquiera yo hace 5 minutos. |
-| **StackOverflow Copy-Paste** | `MAX` | Teclado con las teclas `Ctrl`, `C` y `V` completamente borradas. |
-| **ChatGPT / IA Mística** | `GOD TIER` | *"Arréglame este error porfa no entiendo nada"*. |
-| **Fe en Dios** | `100%` | El único sistema de testing unitario implementado. |
+</div>
 
----
+<br>
 
-## 🎮 INSTALACIÓN (SOLO PARA GAMERS DE ÉLITE)
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-Abre tu terminal hacker (con letras verdes obligatoriamente) y ejecuta este comando prohibido por la NASA:
+<h2 align="center">🕹️ INSTRUCCIONES DE INSTALACIÓN (PROHIBIDO EN 14 PAÍSES) 🕹️</h2>
+
+Abre tu terminal de **HACKER DE PELÍCULA DE LOS 90** (obligatorio fondo negro y letras verdes fosforescentes) y escribe esto mientras suena *Darude - Sandstorm* de fondo:
 
 ```bash
-# Paso 1: Clonar esta belleza
+# 1. Robar el repositorio con sigilo nivel ninja
 git clone [https://github.com/tu-usuario/repositor-pro.git](https://github.com/tu-usuario/repositor-pro.git)
 
-# Paso 2: Entrar en modo diablo
+# 2. Entrar a la zona de peligro (Danger Zone)
 cd repositor-pro
 
-# Paso 3: Rezar
-npm run rezando-para-que-no-explote --force --yolo
+# 3. Instalar 48 GB de node_modules que nunca se van a usar
+npm install --save-dev doritos mountain-dew airhorn-js --force --yolo
+
+# 4. Ejecutar y correr lo más lejos posible del servidor
+./iniciar_apocalipsis.sh --no-scope --360
