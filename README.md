@@ -67,34 +67,3 @@
 <h2 align="center">⚡ ARSENAL TECNOLÓGICO (NIVEL DIOS OLÍMPICO) ⚡</h2>
 
 <div align="center">
-
-| ⚙️ Módulo / Tecnología | 📊 Nivel de Poder | 💀 Efecto Secundario en la Realidad | Estado |
-| :--- | :---: | :--- | :---: |
-| **🍝 Código Espagueti™ v9.9** | `OVER 9000` | Nadie sabe cómo funciona, ni siquiera Dios. | 🟢 `ON FIRE` |
-| **📋 StackOverflow Copy-Paste** | `MAXED OUT` | Las teclas `Ctrl`, `C` y `V` se fundieron con el plástico. | 🟢 `GODLIKE` |
-| **🙏 Fe Ciega & Rezos** | `100.00%` | Único framework de testing unitario aprobado por la NASA. | 🟡 `PRAYING` |
-| **🤖 IA Mística Alucinógena** | `ULTRA INSTINCT` | *"No entiendo el error, arréglalo porfa te lo ruego"*. | 🔴 `CRITICAL` |
-| **💥 `git push --force`** | `360 NOSCOPE` | Borra el trabajo de tus compañeros con estilo épico. | 🟣 `LETHAL` |
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-<h2 align="center">🕹️ INSTRUCCIONES DE INSTALACIÓN (PROHIBIDO EN 14 PAÍSES) 🕹️</h2>
-
-Abre tu terminal de **HACKER DE PELÍCULA DE LOS 90** (obligatorio fondo negro y letras verdes fosforescentes) y escribe esto mientras suena *Darude - Sandstorm* de fondo:
-
-```bash
-# 1. Robar el repositorio con sigilo nivel ninja
-git clone [https://github.com/tu-usuario/repositor-pro.git](https://github.com/tu-usuario/repositor-pro.git)
-
-# 2. Entrar a la zona de peligro (Danger Zone)
-cd repositor-pro
-
-# 3. Instalar 48 GB de node_modules que nunca se van a usar
-npm install --save-dev doritos mountain-dew airhorn-js --force --yolo
-
-# 4. Ejecutar y correr lo más lejos posible del servidor
-./iniciar_apocalipsis.sh --no-scope --360
